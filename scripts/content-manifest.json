@@ -1,0 +1,108 @@
+{
+  "towns": [
+    {
+      "townSlug": "zhouzhuang",
+      "wikiTitle": "周庄古镇",
+      "commonsQuery": "Zhouzhuang ancient town China",
+      "label": "周庄古镇"
+    },
+    {
+      "townSlug": "wuzhen",
+      "wikiTitle": "乌镇",
+      "commonsQuery": "Wuzhen water town",
+      "label": "乌镇"
+    },
+    {
+      "townSlug": "hexia",
+      "wikiTitle": "河下古镇",
+      "commonsQuery": "Huaian ancient town canal",
+      "label": "河下古镇"
+    }
+  ],
+  "spots": [
+    {
+      "townSlug": "zhouzhuang",
+      "spotId": "shuangqiao",
+      "wikiTitle": "双桥 (周庄)",
+      "commonsQuery": "Twin Bridges Zhouzhuang",
+      "label": "周庄双桥"
+    },
+    {
+      "townSlug": "zhouzhuang",
+      "spotId": "shenting",
+      "wikiTitle": "沈厅",
+      "commonsQuery": "Shen Residence Zhouzhuang",
+      "label": "沈厅"
+    },
+    {
+      "townSlug": "zhouzhuang",
+      "spotId": "zhangting",
+      "wikiTitle": "张厅",
+      "commonsQuery": "Zhang Residence Zhouzhuang",
+      "label": "张厅"
+    },
+    {
+      "townSlug": "zhouzhuang",
+      "spotId": "nanhu",
+      "wikiTitle": "周庄古镇",
+      "commonsQuery": "Zhouzhuang South Lake",
+      "label": "南湖秋月"
+    },
+    {
+      "townSlug": "wuzhen",
+      "spotId": "xizha",
+      "wikiTitle": "乌镇",
+      "commonsQuery": "Wuzhen West Scenic Zone night",
+      "label": "西栅"
+    },
+    {
+      "townSlug": "wuzhen",
+      "spotId": "muxin",
+      "wikiTitle": "木心美术馆",
+      "commonsQuery": "Muxin Art Museum Wuzhen",
+      "label": "木心美术馆"
+    },
+    {
+      "townSlug": "wuzhen",
+      "spotId": "ranfang",
+      "wikiTitle": "乌镇",
+      "commonsQuery": "Wuzhen blue calico dye",
+      "label": "宏源泰染坊"
+    },
+    {
+      "townSlug": "wuzhen",
+      "spotId": "zhaoming",
+      "wikiTitle": "乌镇",
+      "commonsQuery": "Wuzhen academy",
+      "label": "昭明书院"
+    },
+    {
+      "townSlug": "hexia",
+      "spotId": "wucheng-en",
+      "wikiTitle": "吴承恩故居",
+      "commonsQuery": "Wu Cheng'en residence",
+      "label": "吴承恩故居"
+    },
+    {
+      "townSlug": "hexia",
+      "spotId": "zhuangyuan",
+      "wikiTitle": "河下古镇",
+      "commonsQuery": "Hexia ancient town Huai'an",
+      "label": "状元楼"
+    },
+    {
+      "townSlug": "hexia",
+      "spotId": "wenlou",
+      "wikiTitle": "河下古镇",
+      "commonsQuery": "Huaiyang cuisine Huai'an",
+      "label": "古文楼"
+    },
+    {
+      "townSlug": "hexia",
+      "spotId": "caoyun",
+      "wikiTitle": "京杭大运河",
+      "commonsQuery": "Grand Canal China transport",
+      "label": "漕运博物馆"
+    }
+  ]
+}

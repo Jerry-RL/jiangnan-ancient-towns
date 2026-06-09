@@ -1,0 +1,203 @@
+{
+  "images": [
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Zhouzhuang_02.jpg/1280px-Zhouzhuang_02.jpg",
+      "dest": "media/images/zhouzhuang/morning.jpg",
+      "label": "周庄晨景"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Zhouzhuang_1.jpg/1280px-Zhouzhuang_1.jpg",
+      "dest": "media/images/zhouzhuang/noon.jpg",
+      "label": "周庄日间"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Canal_in_Wuzhen.jpg/1280px-Canal_in_Wuzhen.jpg",
+      "dest": "media/images/zhouzhuang/evening.jpg",
+      "label": "周庄傍晚"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Wuzhen_at_night.jpg/1280px-Wuzhen_at_night.jpg",
+      "dest": "media/images/zhouzhuang/night.jpg",
+      "label": "周庄夜景"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Canal_in_Wuzhen.jpg/1280px-Canal_in_Wuzhen.jpg",
+      "dest": "media/images/wuzhen/morning.jpg",
+      "label": "乌镇晨景"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Wuzhen_West_Scenic_Zone_2019_01.jpg/1280px-Wuzhen_West_Scenic_Zone_2019_01.jpg",
+      "dest": "media/images/wuzhen/noon.jpg",
+      "label": "乌镇日间"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Wuzhen%2C_Zhejiang%2C_China.jpg/1280px-Wuzhen%2C_Zhejiang%2C_China.jpg",
+      "dest": "media/images/wuzhen/evening.jpg",
+      "label": "乌镇傍晚"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Wuzhen_at_night.jpg/1280px-Wuzhen_at_night.jpg",
+      "dest": "media/images/wuzhen/night.jpg",
+      "label": "乌镇夜景"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Zhouzhuang_02.jpg/1280px-Zhouzhuang_02.jpg",
+      "dest": "media/images/hexia/morning.jpg",
+      "label": "河下晨景"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Zhouzhuang_1.jpg/1280px-Zhouzhuang_1.jpg",
+      "dest": "media/images/hexia/noon.jpg",
+      "label": "河下日间"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Wuzhen%2C_Zhejiang%2C_China.jpg/1280px-Wuzhen%2C_Zhejiang%2C_China.jpg",
+      "dest": "media/images/hexia/evening.jpg",
+      "label": "河下傍晚"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Wuzhen_at_night.jpg/1280px-Wuzhen_at_night.jpg",
+      "dest": "media/images/hexia/night.jpg",
+      "label": "河下夜景"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Canal_in_Wuzhen.jpg/1920px-Canal_in_Wuzhen.jpg",
+      "dest": "media/images/home/morning.jpg",
+      "label": "首页晨景"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Wuzhen_West_Scenic_Zone_2019_01.jpg/1920px-Wuzhen_West_Scenic_Zone_2019_01.jpg",
+      "dest": "media/images/home/noon.jpg",
+      "label": "首页午景"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Wuzhen%2C_Zhejiang%2C_China.jpg/1920px-Wuzhen%2C_Zhejiang%2C_China.jpg",
+      "dest": "media/images/home/evening.jpg",
+      "label": "首页傍晚"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Wuzhen_at_night.jpg/1920px-Wuzhen_at_night.jpg",
+      "dest": "media/images/home/night.jpg",
+      "label": "首页夜景"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Zhouzhuang_02.jpg/800px-Zhouzhuang_02.jpg",
+      "dest": "media/images/spots/bridge.jpg",
+      "label": "双桥"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Zhouzhuang_1.jpg/800px-Zhouzhuang_1.jpg",
+      "dest": "media/images/spots/ancient-house.jpg",
+      "label": "古宅"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Wuzhen_at_night.jpg/800px-Wuzhen_at_night.jpg",
+      "dest": "media/images/spots/night-scene.jpg",
+      "label": "夜景"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Wuzhen_West_Scenic_Zone_2019_01.jpg/800px-Wuzhen_West_Scenic_Zone_2019_01.jpg",
+      "dest": "media/images/spots/museum.jpg",
+      "label": "博物馆"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Canal_in_Wuzhen.jpg/800px-Canal_in_Wuzhen.jpg",
+      "dest": "media/images/spots/water-canal.jpg",
+      "label": "水巷"
+    }
+  ],
+  "videos": [
+    {
+      "url": "https://assets.mixkit.co/videos/preview/mixkit-aerial-view-of-a-town-near-a-river-4243-large.mp4",
+      "dest": "media/videos/home-morning.mp4",
+      "label": "首页晨视频"
+    },
+    {
+      "url": "https://assets.mixkit.co/videos/preview/mixkit-aerial-view-of-a-town-near-a-river-4243-large.mp4",
+      "dest": "media/videos/home-noon.mp4",
+      "label": "首页午视频"
+    },
+    {
+      "url": "https://assets.mixkit.co/videos/preview/mixkit-river-flowing-in-the-woods-504-large.mp4",
+      "dest": "media/videos/home-evening.mp4",
+      "label": "首页傍晚视频"
+    },
+    {
+      "url": "https://assets.mixkit.co/videos/preview/mixkit-night-shot-of-a-river-in-the-city-4268-large.mp4",
+      "dest": "media/videos/home-night.mp4",
+      "label": "首页夜视频"
+    },
+    {
+      "url": "https://assets.mixkit.co/videos/preview/mixkit-aerial-view-of-a-town-near-a-river-4243-large.mp4",
+      "dest": "media/videos/zhouzhuang-morning.mp4",
+      "label": "周庄晨视频"
+    },
+    {
+      "url": "https://assets.mixkit.co/videos/preview/mixkit-aerial-view-of-a-town-near-a-river-4243-large.mp4",
+      "dest": "media/videos/zhouzhuang-noon.mp4",
+      "label": "周庄午视频"
+    },
+    {
+      "url": "https://assets.mixkit.co/videos/preview/mixkit-river-flowing-in-the-woods-504-large.mp4",
+      "dest": "media/videos/zhouzhuang-evening.mp4",
+      "label": "周庄傍晚视频"
+    },
+    {
+      "url": "https://assets.mixkit.co/videos/preview/mixkit-night-shot-of-a-river-in-the-city-4268-large.mp4",
+      "dest": "media/videos/zhouzhuang-night.mp4",
+      "label": "周庄夜视频"
+    },
+    {
+      "url": "https://assets.mixkit.co/videos/preview/mixkit-aerial-view-of-a-town-near-a-river-4243-large.mp4",
+      "dest": "media/videos/wuzhen-morning.mp4",
+      "label": "乌镇晨视频"
+    },
+    {
+      "url": "https://assets.mixkit.co/videos/preview/mixkit-aerial-view-of-a-town-near-a-river-4243-large.mp4",
+      "dest": "media/videos/wuzhen-noon.mp4",
+      "label": "乌镇午视频"
+    },
+    {
+      "url": "https://assets.mixkit.co/videos/preview/mixkit-river-flowing-in-the-woods-504-large.mp4",
+      "dest": "media/videos/wuzhen-evening.mp4",
+      "label": "乌镇傍晚视频"
+    },
+    {
+      "url": "https://assets.mixkit.co/videos/preview/mixkit-night-shot-of-a-river-in-the-city-4268-large.mp4",
+      "dest": "media/videos/wuzhen-night.mp4",
+      "label": "乌镇夜视频"
+    },
+    {
+      "url": "https://assets.mixkit.co/videos/preview/mixkit-aerial-view-of-a-town-near-a-river-4243-large.mp4",
+      "dest": "media/videos/hexia-morning.mp4",
+      "label": "河下晨视频"
+    },
+    {
+      "url": "https://assets.mixkit.co/videos/preview/mixkit-aerial-view-of-a-town-near-a-river-4243-large.mp4",
+      "dest": "media/videos/hexia-noon.mp4",
+      "label": "河下午视频"
+    },
+    {
+      "url": "https://assets.mixkit.co/videos/preview/mixkit-river-flowing-in-the-woods-504-large.mp4",
+      "dest": "media/videos/hexia-evening.mp4",
+      "label": "河下傍晚视频"
+    },
+    {
+      "url": "https://assets.mixkit.co/videos/preview/mixkit-night-shot-of-a-river-in-the-city-4268-large.mp4",
+      "dest": "media/videos/hexia-night.mp4",
+      "label": "河下夜视频"
+    }
+  ],
+  "scrapeTargets": [
+    {
+      "site": "周庄官网",
+      "url": "https://www.zhouzhuang.com/",
+      "dest": "media/images/scraped/zhouzhuang-og.jpg"
+    },
+    {
+      "site": "乌镇官网",
+      "url": "https://www.wuzhen.com.cn/",
+      "dest": "media/images/scraped/wuzhen-og.jpg"
+    }
+  ]
+}

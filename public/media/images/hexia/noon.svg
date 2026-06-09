@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080">
+  <defs><linearGradient id="gnoon" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#87CEEB"/><stop offset="100%" stop-color="#f0e8c8"/>
+  </linearGradient></defs>
+  <rect width="1920" height="1080" fill="url(#gnoon)"/>
+  <path d="M0 620 Q480 560 960 620 T1920 620 V1080 H0Z" fill="#4a8a8a" opacity="0.7"/>
+  <rect x="360" y="340" width="120" height="160" fill="#2a2a2a" opacity="0.2"/>
+  <polygon points="360,340 420,270 480,340" fill="#1a1a1a" opacity="0.25"/>
+  <rect x="760" y="300" width="160" height="200" fill="#2a2a2a" opacity="0.18"/>
+  <rect x="1160" y="320" width="130" height="170" fill="#2a2a2a" opacity="0.2"/>
+  
+  
+  <text x="960" y="900" text-anchor="middle" font-family="serif" font-size="48" fill="#4a2818" opacity="0.35" letter-spacing="16">河下古镇</text>
+</svg>

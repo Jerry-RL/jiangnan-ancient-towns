@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" fill="none">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2a3f4f"/>
+      <stop offset="60%" stop-color="#5a8a8a"/>
+      <stop offset="100%" stop-color="#8ab5b5"/>
+    </linearGradient>
+    <linearGradient id="water" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3d6a6a"/>
+      <stop offset="100%" stop-color="#1a4545"/>
+    </linearGradient>
+  </defs>
+  <rect width="1920" height="1080" fill="url(#sky)"/>
+  <circle cx="1600" cy="200" r="80" fill="#f5e6c8" opacity="0.7"/>
+  <path d="M0 650 Q480 580 960 650 T1920 650 V1080 H0Z" fill="url(#water)"/>
+  <path d="M0 700 Q320 660 640 700 T1280 700 T1920 700 V1080 H0Z" fill="#1a3535" opacity="0.4"/>
+  <rect x="200" y="420" width="120" height="160" fill="#2a2a2a" opacity="0.6"/>
+  <polygon points="200,420 260,360 320,420" fill="#1a1a1a" opacity="0.7"/>
+  <rect x="500" y="380" width="160" height="200" fill="#2a2a2a" opacity="0.55"/>
+  <polygon points="500,380 580,300 660,380" fill="#1a1a1a" opacity="0.65"/>
+  <rect x="900" y="400" width="140" height="180" fill="#2a2a2a" opacity="0.5"/>
+  <polygon points="900,400 970,330 1040,400" fill="#1a1a1a" opacity="0.6"/>
+  <rect x="1300" y="360" width="180" height="220" fill="#2a2a2a" opacity="0.55"/>
+  <polygon points="1300,360 1390,270 1480,360" fill="#1a1a1a" opacity="0.65"/>
+  <path d="M350 650 Q400 620 450 650" stroke="#c9a962" stroke-width="3" opacity="0.5"/>
+  <ellipse cx="400" cy="680" rx="60" ry="15" fill="#1a3535" opacity="0.5"/>
+  <text x="960" y="900" text-anchor="middle" font-family="serif" font-size="48" fill="#f7f4ef" opacity="0.3" letter-spacing="20">江南三大古镇</text>
+</svg>
